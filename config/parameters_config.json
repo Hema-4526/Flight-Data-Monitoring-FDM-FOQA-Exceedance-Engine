@@ -1,0 +1,25 @@
+{
+  "hard_landing": {
+    "parameter": "Vertical_Accel_G",
+    "threshold_max": 1.8,
+    "unit": "G",
+    "condition": "touchdown"
+  },
+  "unstabilized_approach": {
+    "parameter": "Vertical_Speed_fpm",
+    "threshold_max": -1000,
+    "altitude_below_ft": 1000,
+    "unit": "fpm"
+  },
+  "excessive_bank_angle": {
+    "parameter": "Roll_deg",
+    "threshold_abs_max": 30,
+    "altitude_below_ft": 500,
+    "unit": "deg"
+  },
+  "overspeed": {
+    "parameter": "Airspeed_kts",
+    "threshold_max_cruise": 320,
+    "unit": "kts"
+  }
+}
